@@ -1,0 +1,100 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: darkgray;
+    text-align: center;
+    border-bottom: 2px solid black;
+    padding: 20px;
+}
+
+#title{
+    color: green;
+    font-family: "Inter", sans-serif;
+}
+
+#searchDiv{
+    display: flex;
+    gap: 20px;
+}
+
+#countryInput{
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    border: none;
+    color: white;
+    background-color: gray;
+    width: 150px;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#searchBtn{
+    font-family: "Inter", sans-serif;
+    background-color: green;
+    border: none;
+    width: 100px;
+    height: 40px;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+}
+#searchBtn:hover{
+    cursor: pointer;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#message{
+    font-family: "Inter", sans-serif;
+    position: fixed;
+    padding-top: 30px;
+}
+
+#countryContainer{
+    display: flex;
+    gap: 50px;
+    margin: 0 auto;
+    width: 50%;
+    height: 400px;
+    padding-top: 50px;
+    background-color: dimgray;
+    justify-content: center;
+    align-items: center;
+}
+
+#countryContainer img{
+    width: 40%;
+}
+
+#countryContainer.hidden{
+    display: none;
+}
+
+#countryName{
+    font-family: "Inter", sans-serif;
+    color: white;
+}
+
+#capital{
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: 18px;
+}
+
+#population{
+    font-family: "Inter", sans-serif;
+    color: white;
+    font-size: 18px;
+}
